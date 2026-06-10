@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex3</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex3</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Csobretaula%5Cdocuments%5Canna%5Cuoc%5Cprogramaci%C3%B3%20ci%C3%A8ncia%20dades%5Cpac%204_anna%20saliente%5Csrc%5Cexercises%5Cex3.py">c:\users\sobretaula\documents\anna\uoc\programació ciència dades\pac 4_anna saliente\src\exercises\ex3.py</a></td></tr></table>
+    <p><span class="code">PAC&nbsp;4&nbsp;-&nbsp;Anna&nbsp;Saliente&nbsp;Andrés<br>
+Exercici&nbsp;3</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"><a href="matplotlib.pyplot.html">matplotlib.pyplot</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-goals_distribution"><strong>goals_distribution</strong></a>(data: pandas.core.frame.DataFrame) -&gt; tuple[pandas.core.frame.DataFrame, pandas.core.frame.DataFrame]</dt><dd><span class="code">Retorna&nbsp;dos&nbsp;dataframes:&nbsp;distr_goals_home,&nbsp;distr_goals_away.<br>
+Aquests&nbsp;dataframes&nbsp;contenen&nbsp;com&nbsp;a&nbsp;índex&nbsp;el&nbsp;número&nbsp;de&nbsp;gols&nbsp;marcats&nbsp;(per&nbsp;ex,&nbsp;FTHG),&nbsp;i&nbsp;com&nbsp;a&nbsp;<br>
+columna&nbsp;el&nbsp;número&nbsp;de&nbsp;partits&nbsp;en&nbsp;què&nbsp;es&nbsp;van&nbsp;marcar&nbsp;aquest&nbsp;número&nbsp;de&nbsp;gols.<br>
+Per&nbsp;exemple,&nbsp;hi&nbsp;ha&nbsp;2598&nbsp;partits&nbsp;en&nbsp;que&nbsp;FTHG=0&nbsp;(els&nbsp;equips&nbsp;locals&nbsp;no&nbsp;van&nbsp;marcar&nbsp;cap&nbsp;gol).<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;data(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;FTHG&nbsp;i&nbsp;FTAG.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;tuple[pd.DataFrame,&nbsp;pd.DataFrame]:&nbsp;Retorna&nbsp;dos&nbsp;dataframes:&nbsp;distr_goals_home,&nbsp;distr_goals_away.</span></dd></dl>
+ <dl><dt><a name="-plot_goals_distribution"><strong>plot_goals_distribution</strong></a>(
+    distr_goals_home: pandas.core.frame.DataFrame,
+    distr_goals_away: pandas.core.frame.DataFrame
+) -&gt; None</dt><dd><span class="code">Representa&nbsp;la&nbsp;informació&nbsp;de&nbsp;la&nbsp;distribució&nbsp;de&nbsp;gols&nbsp;dels&nbsp;equips&nbsp;locals&nbsp;i&nbsp;visitants.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;distr_goals_home&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;índex&nbsp;de&nbsp;gols&nbsp;i&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columna&nbsp;'Partits'&nbsp;per&nbsp;locals.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;distr_goals_away&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;índex&nbsp;de&nbsp;gols&nbsp;i&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;columna&nbsp;'Partits'&nbsp;per&nbsp;visitants.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>DATE_TIME</strong> = '20260608_194839'<br>
+<strong>NOM_ALUMNE</strong> = 'Anna Saliente Andrés'</td></tr></table>
+</body></html>

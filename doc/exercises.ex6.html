@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex6</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex6</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Csobretaula%5Cdocuments%5Canna%5Cuoc%5Cprogramaci%C3%B3%20ci%C3%A8ncia%20dades%5Cpac%204_anna%20saliente%5Csrc%5Cexercises%5Cex6.py">c:\users\sobretaula\documents\anna\uoc\programació ciència dades\pac 4_anna saliente\src\exercises\ex6.py</a></td></tr></table>
+    <p><span class="code">PAC&nbsp;4&nbsp;-&nbsp;Anna&nbsp;Saliente&nbsp;Andrés<br>
+Exercici&nbsp;6</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="os.html">os</a><br>
+</td><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"><a href="matplotlib.pyplot.html">matplotlib.pyplot</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-fun_summary_1996_2025"><strong>fun_summary_1996_2025</strong></a>(
+    df_punts: pandas.core.frame.DataFrame,
+    df_home_gols: pandas.core.frame.DataFrame,
+    df_away_gols: pandas.core.frame.DataFrame,
+    df_total_gols: pandas.core.frame.DataFrame
+) -&gt; pandas.core.frame.DataFrame</dt><dd><span class="code">Crea&nbsp;el&nbsp;dataframe&nbsp;summary_1996_2025&nbsp;a&nbsp;partir&nbsp;de&nbsp;la&nbsp;concatenació&nbsp;dels&nbsp;4&nbsp;dataframes.</span></dd></dl>
+ <dl><dt><a name="-fun_total_goals"><strong>fun_total_goals</strong></a>(data: pandas.core.frame.DataFrame) -&gt; tuple[int, int, int]</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;&nbsp;de&nbsp;gols&nbsp;marcats&nbsp;com&nbsp;a&nbsp;local,&nbsp;com&nbsp;a&nbsp;visitant&nbsp;i&nbsp;com&nbsp;a&nbsp;total.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;data(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'FTHG'&nbsp;i&nbsp;'FTAG'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;tupla&nbsp;de&nbsp;tres&nbsp;números&nbsp;enters:&nbsp;(home_goals,&nbsp;away_goals,&nbsp;total_goals).</span></dd></dl>
+ <dl><dt><a name="-fun_total_goals_by_team"><strong>fun_total_goals_by_team</strong></a>(data: pandas.core.frame.DataFrame) -&gt; tuple</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;gols&nbsp;marcats&nbsp;com&nbsp;a&nbsp;local,&nbsp;com&nbsp;a&nbsp;visitant&nbsp;i&nbsp;com&nbsp;a&nbsp;total&nbsp;per&nbsp;a&nbsp;cada&nbsp;equip.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;data(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnnes&nbsp;'HomeTeam',&nbsp;'AwayTeam',&nbsp;'FTHG'&nbsp;i&nbsp;'FTAG'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;tupla&nbsp;de&nbsp;tres&nbsp;dataframes:&nbsp;(home_goals_by_team,&nbsp;away_goals_by_team,&nbsp;total_goals_by_team).</span></dd></dl>
+ <dl><dt><a name="-podium"><strong>podium</strong></a>(summary_df: pandas.core.frame.DataFrame) -&gt; None</dt><dd><span class="code">Crea&nbsp;una&nbsp;gràfica&nbsp;de&nbsp;pòdium&nbsp;amb&nbsp;els&nbsp;3&nbsp;millors&nbsp;equips&nbsp;en&nbsp;punts.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;summary_df&nbsp;(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;columnes&nbsp;'Equip',&nbsp;'Metrica',&nbsp;'Valor'</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>DATE_TIME</strong> = '20260608_194858'<br>
+<strong>NOM_ALUMNE</strong> = 'Anna Saliente Andrés'</td></tr></table>
+</body></html>

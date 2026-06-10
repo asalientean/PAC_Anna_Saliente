@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex5</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex5</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Csobretaula%5Cdocuments%5Canna%5Cuoc%5Cprogramaci%C3%B3%20ci%C3%A8ncia%20dades%5Cpac%204_anna%20saliente%5Csrc%5Cexercises%5Cex5.py">c:\users\sobretaula\documents\anna\uoc\programació ciència dades\pac 4_anna saliente\src\exercises\ex5.py</a></td></tr></table>
+    <p><span class="code">PAC&nbsp;4&nbsp;-&nbsp;Anna&nbsp;Saliente&nbsp;Andrés<br>
+Exercici&nbsp;5</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_points"><strong>add_points</strong></a>(data: pandas.core.frame.DataFrame) -&gt; pandas.core.frame.DataFrame</dt><dd><span class="code">Afegeix&nbsp;al&nbsp;dataset&nbsp;els&nbsp;punts&nbsp;aconseguits&nbsp;com&nbsp;a&nbsp;local&nbsp;i&nbsp;com&nbsp;a&nbsp;visitant,&nbsp;per&nbsp;cada&nbsp;partit.&nbsp;<br>
+És&nbsp;a&nbsp;dir,&nbsp;crea&nbsp;les&nbsp;&nbsp;&nbsp;columnes&nbsp;points_home&nbsp;i&nbsp;points_away,&nbsp;que&nbsp;poden&nbsp;agafar&nbsp;el&nbsp;valor&nbsp;de&nbsp;3,&nbsp;1&nbsp;o&nbsp;0.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;data(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;H,&nbsp;A&nbsp;i&nbsp;FTR.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;pd.DataFrame:&nbsp;Dataframe&nbsp;amb&nbsp;els&nbsp;punts&nbsp;aconseguits&nbsp;com&nbsp;a&nbsp;local&nbsp;i&nbsp;com&nbsp;a&nbsp;visitant.</span></dd></dl>
+ <dl><dt><a name="-all_time_winner"><strong>all_time_winner</strong></a>(df_total_points: pandas.core.frame.DataFrame) -&gt; tuple</dt><dd><span class="code">Retorna&nbsp;el&nbsp;guanyador&nbsp;d'aquesta&nbsp;lliga&nbsp;històrica&nbsp;i&nbsp;acumulada&nbsp;(l'equip&nbsp;que&nbsp;ha&nbsp;acumulat&nbsp;més&nbsp;punts).<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;df_total_points(pd.DataFrame):&nbsp;Dataframe&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'Equips'&nbsp;i&nbsp;'Punts'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;tuple:&nbsp;(equip,&nbsp;punts)&nbsp;-&gt;&nbsp;l'equip&nbsp;guanyador&nbsp;i&nbsp;els&nbsp;seus&nbsp;punts&nbsp;totals.</span></dd></dl>
+ <dl><dt><a name="-fun_total_points"><strong>fun_total_points</strong></a>(data: pandas.core.frame.DataFrame) -&gt; tuple[pandas.core.series.Series, pandas.core.frame.DataFrame]</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;punts&nbsp;aconseguits&nbsp;i&nbsp;acumulats&nbsp;des&nbsp;de&nbsp;1995&nbsp;per&nbsp;cada&nbsp;equip.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;data(pd.DataFrame):&nbsp;DataFrame&nbsp;amb&nbsp;les&nbsp;columnes&nbsp;'HomeTeam',&nbsp;'AwayTeam',&nbsp;'points_home'<br>
+&nbsp;&nbsp;i&nbsp;'points_away'.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;tuple:&nbsp;(Series,&nbsp;Dataframe)&nbsp;amb&nbsp;els&nbsp;punts&nbsp;totals&nbsp;per&nbsp;equip.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Series:&nbsp;índex&nbsp;=&nbsp;equip,&nbsp;valor&nbsp;=&nbsp;punts&nbsp;totals<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Dataframe:&nbsp;índex&nbsp;=&nbsp;equip,&nbsp;valor&nbsp;=&nbsp;punts</span></dd></dl>
+</td></tr></table>
+</body></html>
